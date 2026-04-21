@@ -1,0 +1,21 @@
+# Web & Mobil Frontend
+**/node_modules/
+**/.angular/
+**/.vite/
+**/dist/
+
+# Backend (.NET)
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+*.lscache
+.dotnet/
+.dotnet-cli/
+**/wwwroot/uploads/
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
+.run-logs/
